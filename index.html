@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- DRAFT: remove noindex once the group agrees to publish. -->
+  <meta name="robots" content="noindex">
+  <title>StarTrail</title>
+  <meta name="description" content="StarTrail builds retrieval and memory infrastructure for AI agents.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">StarTrail</a>
+    <nav><a class="active" href="index.html">Home</a><a href="about.html">About</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>StarTrail</h1>
+  <!-- Affiliation sentence is taken from the StarTrail-org GitHub profile description. -->
+  <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Our work covers storage-efficient vector search on personal devices, retrieval over web pages and documents in their native visual form, and serving retrieval over large datastores. StarTrail is affiliated with UC Berkeley EECS, including Berkeley NLP and Berkeley SkyLab.</p>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>LEANN<span class="venue">MLSys 2026</span></h3>
+    <p>A low-storage vector index that recomputes embeddings on the fly instead of storing them. On real-world benchmarks it shrinks the index by up to 50x compared with conventional indices while keeping state-of-the-art accuracy and comparable latency for RAG.</p>
+    <div class="links">
+      <a href="https://github.com/StarTrail-org/LEANN">GitHub</a>
+      <a href="https://arxiv.org/abs/2506.08276">arXiv</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>PixelRAG</h3>
+    <p>Retrieval-augmented generation that keeps web pages as screenshots and does both retrieval and reading in pixel space, over a datastore of 30 million Wikipedia screenshots. It outperforms text-based RAG baselines, including on text-centric QA such as NQ and SimpleQA.</p>
+    <div class="links">
+      <a href="https://github.com/StarTrail-org/PixelRAG">GitHub</a>
+      <a href="https://arxiv.org/abs/2606.28344">arXiv</a>
+      <a href="https://pixelrag.ai">Demo</a>
+      <a href="https://huggingface.co/StarTrail-org">Hugging Face</a>
+      <a href="https://status.pixelrag.ai">Status</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>DR Pixel</h3>
+    <p>A page-native deep research agent: it renders each paper page by page, retrieves page images with a vision-language embedding model, and reasons over the images directly instead of OCR text. The repository holds the DRPixelBench benchmark, its evaluation harness and the training code.</p>
+    <div class="links">
+      <a href="https://github.com/StarTrail-org/DRPixel">GitHub</a>
+      <a href="https://huggingface.co/datasets/HughieHu/drpixel-bench">Benchmark data</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>DS SERVE<span class="venue">AAAI 2026</span></h3>
+    <p>A framework that turns a large dataset into a high-throughput, memory-efficient neural retrieval system with a web UI and API. Its public prototype indexes 400B words of LLM pre-training data.</p>
+    <div class="links">
+      <a href="https://github.com/StarTrail-org/RAG-DS-Serve">GitHub</a>
+      <a href="https://berkeley-large-rag.github.io/RAG-DS-Serve/">Blog</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="https://github.com/StarTrail-org">GitHub</a>
+    <a href="https://huggingface.co/StarTrail-org">Hugging Face</a>
+  </div>
+</footer>
+</body>
+</html>

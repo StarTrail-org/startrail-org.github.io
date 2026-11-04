@@ -1,0 +1,56 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #5f6368;
+  --line: #e5e7eb;
+  --accent: #1f4fa3;
+  --card: #f7f8fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317;
+    --fg: #e8eaed;
+    --muted: #9aa0a6;
+    --line: #2a2e35;
+    --accent: #8ab4f8;
+    --card: #1a1d22;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+header { border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand { font-weight: 700; font-size: 20px; color: var(--fg); letter-spacing: .2px; }
+nav a { margin-left: 20px; color: var(--muted); font-size: 15px; }
+nav a.active { color: var(--fg); font-weight: 600; }
+main { padding: 32px 0 56px; }
+h1 { font-size: 28px; margin: 0 0 12px; }
+h2 { font-size: 20px; margin: 40px 0 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.lead { color: var(--fg); font-size: 17px; }
+.project { padding: 16px 18px; background: var(--card); border-radius: 10px; margin-bottom: 14px; }
+.project h3 { margin: 0 0 4px; font-size: 18px; }
+.project .venue { color: var(--muted); font-size: 13px; font-weight: 500; margin-left: 6px; }
+.project p { margin: 4px 0 8px; }
+.links a { margin-right: 14px; font-size: 14px; white-space: nowrap; }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px 16px; }
+.person { text-align: center; }
+.person img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; background: var(--card); }
+.person .name { font-weight: 600; margin-top: 8px; }
+.person .role { color: var(--muted); font-size: 14px; }
+.person .links a { margin: 0 6px; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .wrap { padding: 20px 16px; }
+footer a { margin-right: 14px; }
+@media (max-width: 480px) {
+  nav a { margin-left: 14px; }
+  h1 { font-size: 24px; }
+  .person img { width: 96px; height: 96px; }
+}
