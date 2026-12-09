@@ -17,7 +17,7 @@
 <main class="wrap">
   <h1>StarTrail</h1>
   <!-- Affiliation sentence is taken from the StarTrail-org GitHub profile description. -->
-  <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Our work covers storage-efficient vector search on personal devices, retrieval over web pages and documents in their native visual form, and serving retrieval over large datastores. StarTrail is affiliated with UC Berkeley EECS, including <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> and the <a href="https://sky.cs.berkeley.edu/">Berkeley Sky Computing Lab</a>.</p>
+  <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Our work covers storage-efficient vector search on personal devices, retrieval over web pages, documents and screen history in their native visual form, and serving retrieval over large datastores. StarTrail is affiliated with UC Berkeley EECS, including <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> and the <a href="https://sky.cs.berkeley.edu/">Berkeley Sky Computing Lab</a>.</p>
 
   <h2>Projects</h2>
 
@@ -49,6 +49,17 @@
       <a href="https://github.com/StarTrail-org/DRPixel">GitHub</a>
       <a href="https://arxiv.org/abs/2611.03097">arXiv</a>
       <a href="https://huggingface.co/datasets/HughieHu/drpixel-bench">Benchmark data</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>StreamEmbed</h3>
+    <p>Search your screen history by describing what you saw. It embeds a screenshot every 5 seconds into an index on your laptop, skipping blocks that repeat a neighbor and reusing computation for blocks unchanged since the previous screenshot. On an Apple M2 Pro it embeds a screenshot 2.8–3.7x faster than Qwen3-VL-Embedding-2B while keeping over 98% of its Recall@10 on the ScreenMemEval benchmark.</p>
+    <div class="links">
+      <a href="https://github.com/StarTrail-org/StreamEmbed">GitHub</a>
+      <a href="https://arxiv.org/abs/2611.18516">arXiv</a>
+      <a href="https://pypi.org/project/streamembed/">PyPI</a>
+      <a href="https://huggingface.co/datasets/dayoon/ScreenMemEval">Benchmark data</a>
     </div>
   </div>
 
