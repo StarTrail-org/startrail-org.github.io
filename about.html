@@ -5,21 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About StarTrail</title>
   <meta name="description" content="People behind StarTrail.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 16 16"><path fill="currentColor" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></symbol>
+  <symbol id="i-fork" viewBox="0 0 16 16"><path fill="currentColor" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 16 16"><path fill="currentColor" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></symbol>
+</svg>
+
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html">StarTrail</a>
-    <nav><a href="index.html">Home</a><a class="active" href="about.html">About</a></nav>
+    <a class="brand" href="index.html"><img src="images/startrail.png" alt="">StarTrail</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a class="gh-pill" href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg><span class="label">GitHub</span><span class="gh-count"><svg class="i"><use href="#i-star"/></svg><span data-total="stars">25.4k</span></span></a>
+    </nav>
   </div>
 </header>
-<main class="wrap">
-  <h1>About StarTrail</h1>
-  <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Its code is open source at <a href="https://github.com/StarTrail-org">github.com/StarTrail-org</a>.</p>
 
+<section class="hero small">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h1>The people behind <span class="grad">StarTrail</span></h1>
+    <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Its code is open source at <a href="https://github.com/StarTrail-org">github.com/StarTrail-org</a>.</p>
+    <div class="cta" style="margin-bottom:0">
+      <a class="btn btn-primary" href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg>StarTrail on GitHub</a>
+      <a class="btn btn-ghost" href="index.html#projects">See our projects</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
   <h2>Members</h2>
-  <div class="people">
+  <div class="people" style="margin-top:20px">
     <div class="person">
       <img src="https://github.com/yichuan-w.png?size=240" alt="Yichuan Wang" loading="lazy">
       <div class="name">Yichuan Wang</div>
@@ -46,7 +68,7 @@
     </div>
   </div>
 
-  <h2>Advisors</h2>
+  <h2 class="spaced">Advisors</h2>
   <div class="people">
     <div class="person">
       <!-- Photo from sewonmin.com, resized: her GitHub account has no avatar. -->
@@ -69,16 +91,21 @@
     </div>
   </div>
 
-  <h2>Affiliations</h2>
+  <h2 class="spaced">Affiliations</h2>
   <!-- Text links only: neither lab's site offers its logo for reuse. -->
-  <p>StarTrail is affiliated with UC Berkeley EECS: <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> and the <a href="https://sky.cs.berkeley.edu/">Berkeley Sky Computing Lab</a>.</p>
-
+  <p class="affil">StarTrail is affiliated with UC Berkeley EECS: <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> and the <a href="https://sky.cs.berkeley.edu/">Berkeley Sky Computing Lab</a>.</p>
 </main>
-<footer>
+
+<footer class="site-footer">
   <div class="wrap">
-    <a href="https://github.com/StarTrail-org">GitHub</a>
-    <a href="https://huggingface.co/StarTrail-org">Hugging Face</a>
+    <a class="brand" href="index.html"><img src="images/startrail.png" alt="">StarTrail</a>
+    <div class="foot-links">
+      <a href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+      <a href="https://huggingface.co/StarTrail-org">🤗 Hugging Face</a>
+      <a href="about.html">About</a>
+    </div>
   </div>
 </footer>
+<script src="stats.js" defer></script>
 </body>
 </html>

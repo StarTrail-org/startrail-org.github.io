@@ -3,80 +3,185 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>StarTrail</title>
-  <meta name="description" content="StarTrail builds retrieval and memory infrastructure for AI agents.">
+  <title>StarTrail · Retrieval and memory infrastructure for AI agents</title>
+  <meta name="description" content="StarTrail builds retrieval and memory infrastructure for AI agents. Open source at github.com/StarTrail-org.">
+  <meta property="og:title" content="StarTrail">
+  <meta property="og:description" content="Retrieval and memory infrastructure for AI agents.">
+  <meta property="og:image" content="https://startrail-org.github.io/images/startrail.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 16 16"><path fill="currentColor" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></symbol>
+  <symbol id="i-fork" viewBox="0 0 16 16"><path fill="currentColor" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 16 16"><path fill="currentColor" d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"/></symbol>
+</svg>
+
+<header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html">StarTrail</a>
-    <nav><a class="active" href="index.html">Home</a><a href="about.html">About</a></nav>
+    <a class="brand" href="index.html"><img src="images/startrail.png" alt="">StarTrail</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="gh-pill" href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg><span class="label">GitHub</span><span class="gh-count"><svg class="i"><use href="#i-star"/></svg><span data-total="stars">25.4k</span></span></a>
+    </nav>
   </div>
 </header>
-<main class="wrap">
-  <h1>StarTrail</h1>
-  <!-- Affiliation sentence is taken from the StarTrail-org GitHub profile description. -->
-  <p class="lead">StarTrail builds retrieval and memory infrastructure for AI agents. Our work covers storage-efficient vector search on personal devices, retrieval over web pages, documents and screen history in their native visual form, and serving retrieval over large datastores. StarTrail is affiliated with UC Berkeley EECS, including <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> and the <a href="https://sky.cs.berkeley.edu/">Berkeley Sky Computing Lab</a>.</p>
 
-  <h2>Projects</h2>
-
-  <div class="project">
-    <h3>LEANN<span class="venue">MLSys 2026</span></h3>
-    <p>A low-storage vector index that recomputes embeddings on the fly instead of storing them. On real-world benchmarks it shrinks the index by up to 50x compared with conventional indices while keeping state-of-the-art accuracy and comparable latency for RAG.</p>
-    <div class="links">
-      <a href="https://github.com/StarTrail-org/LEANN">GitHub</a>
-      <a href="https://arxiv.org/abs/2506.08276">arXiv</a>
+<section class="hero">
+  <div class="wrap">
+    <!-- Affiliation sentence is taken from the StarTrail-org GitHub profile description. -->
+    <p class="eyebrow">UC Berkeley EECS · <a href="https://nlp.cs.berkeley.edu/">Berkeley NLP</a> · <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a></p>
+    <h1>Retrieval and memory infrastructure for <span class="grad">AI agents</span></h1>
+    <p class="lead">Our work covers storage-efficient vector search on personal devices, retrieval over web pages, documents and screen history in their native visual form, and serving retrieval over large datastores. All of it is open source.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg>StarTrail on GitHub</a>
+      <a class="btn btn-ghost" href="https://huggingface.co/StarTrail-org">🤗 Hugging Face</a>
+    </div>
+    <div class="stats">
+      <div class="stat-big"><b data-total="stars">25.4k</b><span>GitHub stars</span></div>
+      <div class="stat-big"><b data-total="forks">2.3k</b><span>forks</span></div>
+      <div class="stat-big"><b data-total="contributors">110</b><span>contributors</span></div>
+      <div class="stat-big"><b data-total="projects">5</b><span>open-source projects</span></div>
     </div>
   </div>
+</section>
 
-  <div class="project">
-    <h3>PixelRAG</h3>
-    <p>Retrieval-augmented generation that keeps web pages as screenshots and does both retrieval and reading in pixel space, over a datastore of 30 million Wikipedia screenshots. It outperforms text-based RAG baselines, including on text-centric QA such as NQ and SimpleQA.</p>
-    <div class="links">
-      <a href="https://github.com/StarTrail-org/PixelRAG">GitHub</a>
-      <a href="https://arxiv.org/abs/2606.28344">arXiv</a>
-      <a href="https://pixelrag.ai">Demo</a>
-      <a href="https://huggingface.co/StarTrail-org">Hugging Face</a>
-      <a href="https://status.pixelrag.ai">Status</a>
-    </div>
+<main class="wrap" id="projects">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <span class="live" title="Stars, forks and contributors are fetched from the GitHub API"><i></i><span id="live-label">Live from GitHub</span></span>
   </div>
 
-  <div class="project">
-    <h3>DR Pixel</h3>
-    <p>A page-native deep research agent: it renders each paper page by page, retrieves page images with a vision-language embedding model, and reasons over the images directly instead of OCR text. The repository holds the DRPixelBench benchmark, its evaluation harness and the training code.</p>
-    <div class="links">
-      <a href="https://github.com/StarTrail-org/DRPixel">GitHub</a>
-      <a href="https://arxiv.org/abs/2611.03097">arXiv</a>
-      <a href="https://huggingface.co/datasets/HughieHu/drpixel-bench">Benchmark data</a>
-    </div>
-  </div>
+  <!-- Numbers inside data-stat spans are fallbacks (as of 2026-12-09); stats.js replaces them with live GitHub counts. -->
+  <div class="grid">
+    <article class="card" data-repo="LEANN">
+      <div class="card-head">
+        <div class="logo"><img src="images/logos/leann.png" alt="LEANN logo"></div>
+        <div>
+          <h3><a href="https://github.com/StarTrail-org/LEANN">LEANN</a></h3>
+          <div class="badges"><span class="badge badge-award">MLSys 2026 · Best Paper</span></div>
+        </div>
+      </div>
+      <p>A low-storage vector index that recomputes embeddings on the fly instead of storing them. On real-world benchmarks it shrinks the index by up to 50x compared with conventional indices while keeping state-of-the-art accuracy and comparable latency for RAG.</p>
+      <div class="meta">
+        <a class="m" href="https://github.com/StarTrail-org/LEANN/stargazers" title="GitHub stars"><svg class="i star"><use href="#i-star"/></svg><span data-stat="stars">13.9k</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/LEANN/forks" title="Forks"><svg class="i"><use href="#i-fork"/></svg><span data-stat="forks">1.3k</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/LEANN/graphs/contributors" title="Contributors"><span class="avatars"></span><svg class="i"><use href="#i-people"/></svg><span data-stat="contributors">76</span></a>
+      </div>
+      <div class="links">
+        <a class="chip chip-gh" href="https://github.com/StarTrail-org/LEANN"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+        <a class="chip" href="https://arxiv.org/abs/2506.08276">arXiv</a>
+      </div>
+    </article>
 
-  <div class="project">
-    <h3>StreamEmbed</h3>
-    <p>Search your screen history by describing what you saw. It embeds a screenshot every 5 seconds into an index on your laptop, skipping blocks that repeat a neighbor and reusing computation for blocks unchanged since the previous screenshot. On an Apple M2 Pro it embeds a screenshot 2.8–3.7x faster than Qwen3-VL-Embedding-2B while keeping over 98% of its Recall@10 on the ScreenMemEval benchmark.</p>
-    <div class="links">
-      <a href="https://github.com/StarTrail-org/StreamEmbed">GitHub</a>
-      <a href="https://arxiv.org/abs/2611.18516">arXiv</a>
-      <a href="https://pypi.org/project/streamembed/">PyPI</a>
-      <a href="https://huggingface.co/datasets/dayoon/ScreenMemEval">Benchmark data</a>
-    </div>
-  </div>
+    <article class="card" data-repo="PixelRAG">
+      <div class="card-head">
+        <div class="logo"><img src="images/logos/pixelrag.png" alt="PixelRAG logo"></div>
+        <div>
+          <h3><a href="https://github.com/StarTrail-org/PixelRAG">PixelRAG</a></h3>
+          <div class="badges"><span class="badge">Live demo</span></div>
+        </div>
+      </div>
+      <p>Retrieval-augmented generation that keeps web pages as screenshots and does both retrieval and reading in pixel space, over a datastore of 30 million Wikipedia screenshots. It outperforms text-based RAG baselines, including on text-centric QA such as NQ and SimpleQA.</p>
+      <div class="meta">
+        <a class="m" href="https://github.com/StarTrail-org/PixelRAG/stargazers" title="GitHub stars"><svg class="i star"><use href="#i-star"/></svg><span data-stat="stars">11.5k</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/PixelRAG/forks" title="Forks"><svg class="i"><use href="#i-fork"/></svg><span data-stat="forks">1k</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/PixelRAG/graphs/contributors" title="Contributors"><span class="avatars"></span><svg class="i"><use href="#i-people"/></svg><span data-stat="contributors">41</span></a>
+      </div>
+      <div class="links">
+        <a class="chip chip-gh" href="https://github.com/StarTrail-org/PixelRAG"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+        <a class="chip" href="https://arxiv.org/abs/2606.28344">arXiv</a>
+        <a class="chip" href="https://pixelrag.ai">Demo</a>
+        <a class="chip" href="https://huggingface.co/StarTrail-org">Hugging Face</a>
+        <a class="chip" href="https://status.pixelrag.ai">Status</a>
+      </div>
+    </article>
 
-  <div class="project">
-    <h3>DS SERVE<span class="venue">AAAI 2026</span></h3>
-    <p>A framework that turns a large dataset into a high-throughput, memory-efficient neural retrieval system with a web UI and API. Its public prototype indexes 400B words of LLM pre-training data.</p>
-    <div class="links">
-      <a href="https://github.com/StarTrail-org/RAG-DS-Serve">GitHub</a>
-      <a href="https://berkeley-large-rag.github.io/RAG-DS-Serve/">Blog</a>
-    </div>
+    <article class="card" data-repo="DRPixel">
+      <div class="card-head">
+        <div class="logo"><img src="images/logos/drpixel.svg" alt="DR Pixel logo"></div>
+        <div>
+          <h3><a href="https://github.com/StarTrail-org/DRPixel">DR Pixel</a></h3>
+          <div class="badges"><span class="badge">Benchmark + training code</span></div>
+        </div>
+      </div>
+      <p>A page-native deep research agent: it renders each paper page by page, retrieves page images with a vision-language embedding model, and reasons over the images directly instead of OCR text. The repository holds the DRPixelBench benchmark, its evaluation harness and the training code.</p>
+      <div class="meta">
+        <a class="m" href="https://github.com/StarTrail-org/DRPixel/stargazers" title="GitHub stars"><svg class="i star"><use href="#i-star"/></svg><span data-stat="stars">44</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/DRPixel/forks" title="Forks"><svg class="i"><use href="#i-fork"/></svg><span data-stat="forks">6</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/DRPixel/graphs/contributors" title="Contributors"><span class="avatars"></span><svg class="i"><use href="#i-people"/></svg><span data-stat="contributors">2</span></a>
+      </div>
+      <div class="links">
+        <a class="chip chip-gh" href="https://github.com/StarTrail-org/DRPixel"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+        <a class="chip" href="https://arxiv.org/abs/2611.03097">arXiv</a>
+        <a class="chip" href="https://huggingface.co/datasets/HughieHu/drpixel-bench">Benchmark data</a>
+      </div>
+    </article>
+
+    <article class="card" data-repo="StreamEmbed">
+      <div class="card-head">
+        <div class="logo"><img src="images/logos/streamembed.png" alt="StreamEmbed mascot"></div>
+        <div>
+          <h3><a href="https://github.com/StarTrail-org/StreamEmbed">StreamEmbed</a></h3>
+          <div class="badges"><span class="badge">pip / uv installable</span></div>
+        </div>
+      </div>
+      <p>Search your screen history by describing what you saw. It embeds a screenshot every 5 seconds into an index on your laptop, skipping blocks that repeat a neighbor and reusing computation for blocks unchanged since the previous screenshot. On an Apple M2 Pro it embeds a screenshot 2.8–3.7x faster than Qwen3-VL-Embedding-2B while keeping over 98% of its Recall@10 on the ScreenMemEval benchmark.</p>
+      <div class="meta">
+        <a class="m" href="https://github.com/StarTrail-org/StreamEmbed/stargazers" title="GitHub stars"><svg class="i star"><use href="#i-star"/></svg><span data-stat="stars">8</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/StreamEmbed/forks" title="Forks"><svg class="i"><use href="#i-fork"/></svg><span data-stat="forks">1</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/StreamEmbed/graphs/contributors" title="Contributors"><span class="avatars"></span><svg class="i"><use href="#i-people"/></svg><span data-stat="contributors">2</span></a>
+      </div>
+      <div class="links">
+        <a class="chip chip-gh" href="https://github.com/StarTrail-org/StreamEmbed"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+        <a class="chip" href="https://arxiv.org/abs/2611.18516">arXiv</a>
+        <a class="chip" href="https://pypi.org/project/streamembed/">PyPI</a>
+        <a class="chip" href="https://huggingface.co/datasets/dayoon/ScreenMemEval">Benchmark data</a>
+      </div>
+    </article>
+
+    <article class="card" data-repo="RAG-DS-Serve">
+      <div class="card-head">
+        <div class="logo"><img src="images/logos/dsserve.png" alt="DS SERVE logo"></div>
+        <div>
+          <h3><a href="https://github.com/StarTrail-org/RAG-DS-Serve">DS SERVE</a></h3>
+          <div class="badges"><span class="badge badge-venue">AAAI 2026</span></div>
+        </div>
+      </div>
+      <p>A framework that turns a large dataset into a high-throughput, memory-efficient neural retrieval system with a web UI and API. Its public prototype indexes 400B words of LLM pre-training data.</p>
+      <div class="meta">
+        <a class="m" href="https://github.com/StarTrail-org/RAG-DS-Serve/stargazers" title="GitHub stars"><svg class="i star"><use href="#i-star"/></svg><span data-stat="stars">56</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/RAG-DS-Serve/forks" title="Forks"><svg class="i"><use href="#i-fork"/></svg><span data-stat="forks">7</span></a>
+        <a class="m" href="https://github.com/StarTrail-org/RAG-DS-Serve/graphs/contributors" title="Contributors"><span class="avatars"></span><svg class="i"><use href="#i-people"/></svg><span data-stat="contributors">2</span></a>
+      </div>
+      <div class="links">
+        <a class="chip chip-gh" href="https://github.com/StarTrail-org/RAG-DS-Serve"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+        <a class="chip" href="https://berkeley-large-rag.github.io/RAG-DS-Serve/">Blog</a>
+      </div>
+    </article>
+
+    <a class="card card-more" href="https://github.com/StarTrail-org">
+      <svg class="i big"><use href="#i-github"/></svg>
+      <h3>See everything on GitHub</h3>
+      <p>All StarTrail repositories, issues and releases live at <span class="mono">github.com/StarTrail-org</span>.</p>
+      <span class="arrow">Open GitHub →</span>
+    </a>
   </div>
 </main>
-<footer>
+
+<footer class="site-footer">
   <div class="wrap">
-    <a href="https://github.com/StarTrail-org">GitHub</a>
-    <a href="https://huggingface.co/StarTrail-org">Hugging Face</a>
+    <a class="brand" href="index.html"><img src="images/startrail.png" alt="">StarTrail</a>
+    <div class="foot-links">
+      <a href="https://github.com/StarTrail-org"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+      <a href="https://huggingface.co/StarTrail-org">🤗 Hugging Face</a>
+      <a href="about.html">About</a>
+    </div>
   </div>
 </footer>
+<script src="stats.js" defer></script>
 </body>
 </html>
